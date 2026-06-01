@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt – Josipove Gaće™</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="logo"><h1>Josipove Gaće ™</h1></div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Početna</a></li>
+                    <li><a href="ponuda.html" class="nav-link">Ponuda</a></li>
+                    <li><a href="kontakt.html" class="nav-link active">Kontakt</a></li>
+                    <li><a href="kosarica.html" class="nav-link">Košarica (<span id="cartCount">0</span>)</a></li>
+                </ul>
+            </nav>
+            <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h2>Kontaktirajte nas</h2>
+            <p>Imate pitanje? Želite naručiti veću količinu? Pišite nam – Josip osobno odgovara!</p>
+        </div>
+    </section>
+
+    <!-- O NAMA + SLIKA JOSIPA -->
+    <section class="about-contact">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>O Josipovim Gaćama™</h2>
+                    <p>Josipove Gaće™ osnovao je <strong>Josip Barišić</strong> 2025. godine u maloj radionici u Brtonigli s jednim jedinim ciljem:</p>
+                   
+                    <p><em>„Najbolje gaće su one koje zaboraviš da nosiš.“</em></p>
+                   
+                    <p>Hvala što si dio Josipove obitelji!</p>
+                </div>
+                <div class="about-image">
+                    <img src=images/josip.jpg alt="Josip Barišić – osnivač Josipove Gaće™">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT FORMA -->
+    <section class="contact-form-section">
+    <div class="container">
+        <h2 class="section-title">Pošaljite nam poruku</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Hvala na poruci! Josip će vam se javiti u roku od 24h.'); this.reset();">
+            <div class="form-grid">
+                <div>
+                    <label for="ime">Ime i prezime *</label>
+                    <input type="text" id="ime" name="ime" required>
+                </div>
+                <div>
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="tel">Telefon</label>
+                    <input type="tel" id="tel" name="tel">
+                </div>
+            </div>
+            <div>
+                <label for="poruka">Vaša poruka *</label>
+                <textarea id="poruka" name="poruka" rows="8" required></textarea>
+            </div>
+            <button type="submit" class="btn">Pošalji poruku</button>
+        </form>
+    </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Josipove Gaće ™ • email@josipovegace.hr • Tel: +385 1 696 9696 </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

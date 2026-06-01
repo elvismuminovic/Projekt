@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponuda – Josipove Gaće</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo"><h1>Josipove Gaće ™</h1></div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Početna</a></li>
+                    <li><a href="ponuda.html" class="nav-link active">Ponuda</a></li>
+                    <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                    <li><a href="kosarica.html" class="nav-link">Košarica (<span id="cartCount">0</span>)</a></li>
+                </ul>
+            </nav>
+            <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero"><div class="container"><h2>Naša ponuda</h2></div></section>
+
+    <section class="cards-section">
+        <div class="container">
+            <h2 class="section-title">🩲 Muško</h2>
+            <div class="cards-grid" id="musko"></div>
+
+            <h2 class="section-title">👙 Žensko</h2>
+            <div class="cards-grid" id="zensko"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Josipove Gaće ™  • email@josipovegace.hr • Tel: +385 1 696 9696 </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
